@@ -1,21 +1,127 @@
-<h1 align="center">Hi 👋, I'm Puneet S</h1>
-<h3 align="center">A web developer and aspiring ethical hacker</h3>
+<div align="center">
 
-- 🔭 I’m currently working on **Anti Virus Evasion System**
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:0d1117&height=220&section=header&text=CypherMan&fontSize=70&fontColor=00ff9c&stroke=00ff9c&strokeWidth=1&animation=twinkling" width="100%" alt="CypherMan" />
 
-- 🌱 I’m currently learning **Web Application Penetration Testing**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=00FF9C&center=true&vCenter=true&width=650&lines=yo%2C+I'm+Puneet+%F0%9F%91%8B;I+build+stuff+for+the+web;sometimes+it+even+works+first+try;(ok+rarely)" alt="yo, I'm Puneet. I build stuff for the web" />
 
-- 👯 I’m looking to collaborate on **Cybersecurity based PRojects**
+<br/>
 
-- 🤝 I’m looking for help with **Malware Scripting**
+<img src="https://komarev.com/ghpvc/?username=CypherMan2310&label=nosy+people&color=00ff9c&style=for-the-badge" alt="Profile views" />
+<a href="https://github.com/CypherMan2310?tab=followers"><img src="https://img.shields.io/github/followers/CypherMan2310?label=the+gang&style=for-the-badge&color=0d1117" alt="Followers" /></a>
 
-- 💬 Ask me about **Front-End Development Basics of Linux and Pentesting**
+<br/>
 
-- 📫 How to reach me **spuneetss03@gmail.com**
+<a href="https://www.linkedin.com/in/puneets1003"><img src="https://img.shields.io/badge/the_serious_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/PuneetS1003/"><img src="https://img.shields.io/badge/my_daily_pain-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="mailto:spuneetss03@gmail.com"><img src="https://img.shields.io/badge/slide_into_inbox-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+---
+
+## 🧃 the lore
+
+```bash
+$ whoami
+puneet. CSE at Sathyabama, class of '27.
+
+$ cat current_side_quests.txt
+> full-stack apps
+> machine learning things
+> system design + DevOps
+> poking at web security (the legal kind)
+
+$ uptime
+one DSA grind, every single day
+```
+
+Also ran the tech side of **Techno Summit 2025**: 25+ tracks, 1,000+ sign-ups, and I lived to tell the tale.
+
+## 🕹️ stuff I made
+
+> tap one. they don't bite.
+
+<details>
+<summary><b>✈️ AERO-SIT</b> · "is my flight gonna be late?"</summary>
+<br/>
+
+Yes, probably, and it'll tell you why. Five ML models team up on the answer, with a spinning globe because obviously. Paper submitted to ICMLDE 2026.
+
+</details>
+
+<details>
+<summary><b>🔥 EMBERGRID</b> · it's getting hot in here</summary>
+<br/>
+
+Heatwave warnings ward by ward, with health advice and SMS alerts. Made for Smart India Hackathon (SIH26083).
+
+`Next.js` `FastAPI` `Flask` `SQLite`
+
+</details>
+
+<details>
+<summary><b>🌿 Haven</b> · a chill corner of the internet</summary>
+<br/>
+
+My private wellbeing app, for when the brain needs a breather.
+
+`Next.js` `Supabase` `Gemini API` `Resend` `Vercel`
+
+</details>
+
+<details>
+<summary><b>🔍 ForenXplorer</b> · digital detective mode</summary>
+<br/>
+
+Does the first dig through digital evidence, so you know where to look.
+
+</details>
+
+<details>
+<summary><b>🤖 Job Finder Bot</b> · job hunting while I sleep</summary>
+<br/>
+
+Grabs new openings daily, bins the duplicates and drops the rest into Notion.
+
+`Python` `GitHub Actions` `Notion API`
+
+</details>
+
+## 🎒 what's in the bag
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nextjs&perline=8" alt="Python, Java, C, JavaScript, HTML, CSS, React, Next.js" /><br/>
+<img src="https://skillicons.dev/icons?i=tailwind,nodejs,express,django,fastapi,flask,graphql,mysql&perline=8" alt="Tailwind, Node.js, Express, Django, FastAPI, Flask, GraphQL, MySQL" /><br/>
+<img src="https://skillicons.dev/icons?i=mongodb,supabase,sqlite,opencv,git,githubactions,linux,vercel&perline=8" alt="MongoDB, Supabase, SQLite, OpenCV, Git, GitHub Actions, Linux, Vercel" />
+
+</div>
+
+## 📊 receipts
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CypherMan2310&theme=github_dark" alt="GitHub profile summary" />
+
+<img src="https://streak-stats.demolab.com?user=CypherMan2310&theme=dark&hide_border=true" alt="GitHub streak" />
+
+<img src="https://leetcard.jacoblucas.io/PuneetS1003?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CypherMan2310/CypherMan2310/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/CypherMan2310/CypherMan2310/output/snake.svg" alt="A snake eating my green squares" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+**got a wild idea?** [let's build it](mailto:spuneetss03@gmail.com). thanks for scrolling ✌️
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff9c&height=100&section=footer" width="100%" alt="" />
+
+</div>
